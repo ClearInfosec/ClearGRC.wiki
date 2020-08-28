@@ -1,6 +1,6 @@
 ## Home
 ## Governance
-### Organization
+### [Organization](https://github.com/ClearInfosec/ClearGRC/wiki/Organization)
 ### Policy Library
 ### Process Library
 ### Exception
